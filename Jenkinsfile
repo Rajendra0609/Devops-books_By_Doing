@@ -1,5 +1,7 @@
 pipeline {
-    agent any
+    agent {
+        agent doc
+    }
 
     stages {
         stage('Initial Stage') {
